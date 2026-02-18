@@ -1,5 +1,5 @@
 ## Stakeholders del Proyecto
-[Stakholders](Stakeholders)
+[Stakeholders](Stakeholders)
 
 -----------
 
